@@ -1,4 +1,4 @@
-# Global Fabric Day 2026 (FUGE) - Online
+# End-to-End Data Warehouse with dbt and Microsoft Fabric
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Microsoft Fabric](https://img.shields.io/badge/Microsoft-Fabric-blue)](https://www.microsoft.com/microsoft-fabric)
